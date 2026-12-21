@@ -14,13 +14,13 @@ https://github.com/user-attachments/assets/54ba2b3c-fec4-4627-81fc-25b1cad466fa
 
 [Get the app](https://muqun.dev) · [Feedback & bug reports](https://github.com/osuki-dev/muqun-app/issues)
 
-### Muqun Gateway
+### Muqun Desktop & Gateway
 
-A self-hosted bridge to terminals and coding agents on your machine. No Muqun account or hosted relay. Runs on macOS, Linux and Windows.
+**Muqun Desktop** is one native window for the coding agents on all your computers: conversations, kept terminals, files and the decisions that need you. **Muqun Gateway** is the self-hosted bridge underneath it, and the one the app talks to: it reaches the terminals and coding agents on your machine, with no Muqun account or hosted relay. Desktop installs it for you on first launch. Runs on macOS, Linux and Windows.
 
-[<img src="https://raw.githubusercontent.com/osuki-dev/.github/main/assets/muqun-gateway.gif" alt="Connection schematic: Muqun App connects over HTTPS and SSE to Gateway on your computer, which connects to terminals and agents" width="100%">](https://github.com/osuki-dev/muqun-gateway)
+[<img src="https://raw.githubusercontent.com/osuki-dev/.github/main/assets/muqun-gateway.gif" alt="Connection schematic: Muqun App connects over HTTPS and SSE to Gateway on your computer, which connects to terminals and agents" width="100%">](https://github.com/osuki-dev/muqun-desktop)
 
-[Installation & setup](https://github.com/osuki-dev/muqun-gateway#install) · [Explore the source](https://github.com/osuki-dev/muqun-gateway)
+[Installation & setup](https://github.com/osuki-dev/muqun-desktop#install) · [Explore the source](https://github.com/osuki-dev/muqun-desktop)
 
 ### Skia Diagrams
 
