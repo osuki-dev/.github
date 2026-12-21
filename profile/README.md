@@ -12,11 +12,11 @@ We build tools for working with coding agents, connecting to your own computer, 
 https://github.com/user-attachments/assets/54ba2b3c-fec4-4627-81fc-25b1cad466fa
 <!-- muqun-video:end -->
 
-[Get the app](https://muqun.dev) · [Explore the source](https://github.com/osuki-dev/muqun-app)
+[Get the app](https://muqun.dev) · [Feedback & bug reports](https://github.com/osuki-dev/muqun-app/issues)
 
 ### Muqun Gateway
 
-A self-hosted bridge to terminals and coding agents on your machine. No Muqun account or hosted relay. Runs on macOS and Linux.
+A self-hosted bridge to terminals and coding agents on your machine. No Muqun account or hosted relay. Runs on macOS, Linux and Windows.
 
 [<img src="https://raw.githubusercontent.com/osuki-dev/.github/main/assets/muqun-gateway.gif" alt="Connection schematic: Muqun App connects over HTTPS and SSE to Gateway on your computer, which connects to terminals and agents" width="100%">](https://github.com/osuki-dev/muqun-gateway)
 
